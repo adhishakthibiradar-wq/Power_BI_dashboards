@@ -18,4 +18,6 @@ An interactive Power BI dashboard designed to analyze e-commerce sales performan
 - Data Visualization
 
 ## Dashboard Preview
+<img width="1388" height="772" alt="Dashboard" src="https://github.com/user-attachments/assets/5e22af35-3394-4363-a500-688e7ca114f4" />
+
 
